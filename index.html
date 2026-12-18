@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Un regalo per Enrico</title>
+<meta name="description" content="Un regalo di laurea per il Dott. Enrico Cavuoto.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%238e1b24'/%3E%3Ccircle cx='16' cy='13' r='6' fill='none' stroke='%23e9b949' stroke-width='3'/%3E%3Cpath d='M16 19v9M16 24h4M16 27h3' stroke='%23e9b949' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+  --red:#8e1b24;--red2:#6f121a;--gold:#e9b949;--gold2:#b8862a;
+  --bg:light-dark(#ffffff,#140b0d);--ink:light-dark(#1d1416,#f3ecea);--soft:light-dark(#5c4d50,#c2b3b5);
+  --panel:light-dark(#f6efed,#21151a);--line:light-dark(#e6d9d6,#3a2a2e);--acc:light-dark(#a3202b,#ff7a7f);
+  --leaf:#7fae58;--leaf2:#5f8f3e;--rib:#3e6a28;--stem:#4b7a30}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+h1,h2{font-family:Fraunces,Georgia,"Times New Roman",serif;font-weight:650;line-height:1.05;margin:0}
+h1{font-size:clamp(40px,6.4vw,76px);letter-spacing:-.01em}
+h2{font-size:clamp(30px,4vw,44px);margin-bottom:.45em}
+p{margin:0 0 1em}
+a{color:var(--acc)}
+.band{padding-block:clamp(40px,6vw,96px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1140px;margin:0 auto}
+
+/* hero */
+.hero{background:radial-gradient(900px 600px at 78% 40%,#a82430 0%,var(--red) 55%,var(--red2) 100%);color:#fff7f2;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center;min-height:min(86vh,760px)}
+.kicker{font-size:17px;color:#ffd9cf;margin-bottom:18px}
+.hero h1 span{display:block;color:var(--gold)}
+.lede{font-size:clamp(18px,1.6vw,21px);color:#ffe9e2;max-width:34em;margin-top:26px}
+.cta{display:inline-flex;align-items:center;gap:10px;margin-top:12px;padding:14px 24px;min-height:48px;border-radius:999px;background:var(--gold);color:#3a1a00;font-weight:600;text-decoration:none;box-shadow:0 8px 24px #0004}
+.cta:hover{background:#f3c95f}
+.cta:focus-visible,button:focus-visible,input:focus-visible,.btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.art{width:100%;max-width:560px;justify-self:center;filter:drop-shadow(0 30px 40px #2a030866)}
+.art svg{width:100%;height:auto;display:block}
+
+/* letter */
+.letter .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(24px,5vw,80px)}
+.letter .body{font-size:clamp(17px,1.4vw,19px);max-width:40em}
+.sign{font-family:Fraunces,Georgia,serif;font-size:26px;font-style:italic;color:var(--acc);margin-top:8px}
+
+/* gift facts */
+.gift{background:var(--panel)}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;margin-top:36px;background:var(--line);border:2px solid var(--line);border-radius:20px;overflow:hidden}
+.fact{background:var(--bg);padding:26px 24px}
+.fact b{display:block;font-family:Fraunces,Georgia,serif;font-weight:650;font-size:clamp(32px,3.6vw,46px);line-height:1;color:var(--acc);margin-bottom:10px}
+.fact span{color:var(--soft);font-size:16px}
+.thanks{margin-top:28px;color:var(--soft)}
+
+/* unlock */
+.unlock .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(24px,5vw,72px);align-items:start}
+.console{background:#120709;color:#f3e3df;border-radius:22px;padding:clamp(22px,3vw,36px);box-shadow:0 24px 60px #3b0a1033,inset 0 0 0 1px #ffffff14;position:relative;overflow:hidden}
+.console::before{content:"";position:absolute;inset:0 0 auto;height:4px;background:linear-gradient(90deg,var(--red),var(--gold))}
+.console label{display:block;font-weight:500;margin-bottom:10px;color:#e9cfc9}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+input[type=password],input[type=text]{flex:1 1 220px;font:16px/1.4 "JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;padding:13px 16px;min-height:50px;border-radius:12px;border:1px solid #ffffff2b;background:#ffffff0d;color:#fff}
+input::placeholder{color:#ffffff66}
+button,.btn{font:600 16px/1 Inter,system-ui,sans-serif;min-height:50px;padding:0 22px;border:0;border-radius:12px;background:var(--gold);color:#3a1a00;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none}
+button:hover,.btn:hover{background:#f3c95f}
+button[disabled]{opacity:.7;cursor:progress}
+.ghost{background:#ffffff14;color:#fff}
+.ghost:hover{background:#ffffff24}
+.show{display:flex;align-items:center;gap:8px;margin-top:12px;font-size:15px;color:#cdb3ad;cursor:pointer;width:max-content}
+.show input{width:18px;height:18px;accent-color:var(--gold)}
+.err{min-height:1.5em;margin-top:12px;color:#ff9b9f;font-size:15px}
+.log{font:14px/1.7 "JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;color:#cdb3ad;margin:0;padding:0;list-style:none}
+.log li{opacity:0;transform:translateY(4px);transition:opacity .25s,transform .25s}
+.log li.on{opacity:1;transform:none}
+.log li b{color:#8fd16a;font-weight:700}
+.code{font:700 clamp(22px,3.2vw,34px)/1.2 "JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;letter-spacing:.08em;color:var(--gold);background:#ffffff0a;border:2px dashed #e9b94966;border-radius:14px;padding:20px;text-align:center;margin:18px 0;overflow-wrap:anywhere;user-select:all}
+.got h3{font-family:Fraunces,Georgia,serif;font-size:28px;margin:0 0 4px;color:#fff}
+.got p{color:#e2cdc8;margin:0}
+[hidden]{display:none!important}
+.hint{color:var(--soft);font-size:16px}
+
+/* steps */
+.steps{list-style:none;counter-reset:s;margin:30px 0 0;padding:0;display:grid;gap:0}
+.steps li{counter-increment:s;display:grid;grid-template-columns:52px minmax(0,1fr);gap:18px;padding:20px 0;border-top:1px solid var(--line)}
+.steps li:last-child{border-bottom:1px solid var(--line)}
+.steps li::before{content:counter(s);width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--red);color:#fff;font:650 20px/1 Fraunces,Georgia,serif}
+.steps b{display:block;font-size:18px;margin-bottom:2px}
+.steps span{color:var(--soft)}
+.steps a{overflow-wrap:anywhere}
+.note{margin-top:26px;padding:18px 20px;border-radius:14px;background:var(--panel);color:var(--soft);font-size:16px}
+.note b{color:var(--ink)}
+
+footer{background:var(--red2);color:#ffd9cf;text-align:center;font-size:15px;padding-block:28px}
+footer p{margin:0}
+
+@media(max-width:860px){
+  .hero .wrap,.letter .wrap,.unlock .wrap{grid-template-columns:minmax(0,1fr)}
+  .hero .wrap{min-height:0}
+  .art{max-width:380px;order:-1;margin-bottom:-8px}
+  .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:420px){.facts{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.log li{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+  <div class="wrap">
+    <div>
+      <p class="kicker">Laurea magistrale · Università degli Studi di Salerno</p>
+      <h1>Congratulazioni, <span>Dott. Enrico Cavuoto</span></h1>
+      <p class="lede">Lo strumento che ti ha accompagnato per tutta la tesi adesso è tuo: una licenza completa di <strong>Multiecuscan</strong>, registrata a tuo nome. Ti manca solo la chiave.</p>
+      <a class="cta" href="#sblocca">Apri il regalo ↓</a>
+    </div>
+    <div class="art" aria-hidden="true">
+      <svg viewBox="0 0 400 400" role="img">
+        <defs>
+          <linearGradient id="fob" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a4044"/><stop offset="1" stop-color="#17111a"/></linearGradient>
+          <linearGradient id="blade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f4f1ee"/><stop offset="1" stop-color="#a9a3a0"/></linearGradient>
+          <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset="1" stop-color="#b8862a"/></linearGradient>
+          <linearGradient id="ribbon" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2343f"/><stop offset="1" stop-color="#9c1620"/></linearGradient>
+          <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd27a" stop-opacity=".45"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>
+        </defs>
+        <circle cx="200" cy="200" r="170" fill="url(#glow)"/>
+<path d="M174.0 347.7A150 150 0 0 1 161.2 55.1" fill="none" stroke="var(--stem)" stroke-width="3" stroke-linecap="round"/>
+<g transform="translate(127.5 342.0) rotate(165) scale(0.97)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(134.5 325.4) rotate(241) scale(0.97)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf2)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(98.0 322.1) rotate(178) scale(0.95)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf2)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(108.2 308.0) rotate(254) scale(0.95)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(73.7 296.3) rotate(191) scale(0.92)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(86.4 285.1) rotate(267) scale(0.92)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf2)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(55.7 265.8) rotate(204) scale(0.89)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf2)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(70.2 258.0) rotate(280) scale(0.89)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(45.0 232.1) rotate(217) scale(0.87)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(60.4 227.9) rotate(293) scale(0.87)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf2)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(42.0 197.0) rotate(230) scale(0.84)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf2)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(57.4 196.3) rotate(306) scale(0.84)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(46.8 162.1) rotate(242) scale(0.81)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(61.6 164.8) rotate(318) scale(0.81)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf2)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(59.3 129.2) rotate(255) scale(0.78)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf2)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(72.6 134.9) rotate(331) scale(0.78)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(78.7 99.9) rotate(268) scale(0.76)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(90.0 108.2) rotate(344) scale(0.76)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf2)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(104.0 75.8) rotate(281) scale(0.73)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf2)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(112.9 86.0) rotate(357) scale(0.73)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(134.1 57.8) rotate(294) scale(0.70)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(140.2 69.3) rotate(370) scale(0.70)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf2)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(167.3 47.0) rotate(307) scale(0.68)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf2)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(170.5 59.1) rotate(383) scale(0.68)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<path d="M226.0 347.7A150 150 0 0 0 238.8 55.1" fill="none" stroke="var(--stem)" stroke-width="3" stroke-linecap="round"/>
+<g transform="translate(265.5 325.4) rotate(-61) scale(0.97)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(272.5 342.0) rotate(15) scale(0.97)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf2)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(291.8 308.0) rotate(-74) scale(0.95)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf2)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(302.0 322.1) rotate(2) scale(0.95)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(313.6 285.1) rotate(-87) scale(0.92)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(326.3 296.3) rotate(-11) scale(0.92)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf2)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(329.8 258.0) rotate(-100) scale(0.89)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf2)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(344.3 265.8) rotate(-24) scale(0.89)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(339.6 227.9) rotate(-113) scale(0.87)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(355.0 232.1) rotate(-37) scale(0.87)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf2)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(342.6 196.3) rotate(-126) scale(0.84)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf2)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(358.0 197.0) rotate(-50) scale(0.84)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(338.4 164.8) rotate(-138) scale(0.81)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(353.2 162.1) rotate(-62) scale(0.81)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf2)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(327.4 134.9) rotate(-151) scale(0.78)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf2)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(340.7 129.2) rotate(-75) scale(0.78)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(310.0 108.2) rotate(-164) scale(0.76)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(321.3 99.9) rotate(-88) scale(0.76)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf2)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(287.1 86.0) rotate(-177) scale(0.73)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf2)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(296.0 75.8) rotate(-101) scale(0.73)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(259.8 69.3) rotate(-190) scale(0.70)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(265.9 57.8) rotate(-114) scale(0.70)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf2)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(229.5 59.1) rotate(-203) scale(0.68)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf2)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+<g transform="translate(232.7 47.0) rotate(-127) scale(0.68)"><path d="M-17 0C-9-9 9-9 17 0C9 9-9 9-17 0Z" fill="var(--leaf)"/><path d="M-15 0H14" stroke="var(--rib)" stroke-width="1.2"/></g>
+        <!-- ribbon bow at the base of the wreath -->
+        <g transform="translate(200 352)">
+          <path d="M-6 4L-34 46L-20 44L-12 58L4 10Z" fill="#9c1620"/>
+          <path d="M6 4L34 46L20 44L12 58L-4 10Z" fill="#b51d28"/>
+          <path d="M0 0C-20-22-52-22-50-2C-48 16-20 12 0 0Z" fill="url(#ribbon)"/>
+          <path d="M0 0C20-22 52-22 50-2C48 16 20 12 0 0Z" fill="url(#ribbon)"/>
+          <path d="M-44-4C-36-14-20-12-8-4" stroke="#ff8a8f" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <ellipse cx="0" cy="0" rx="10" ry="9" fill="#c8232e"/>
+          <ellipse cx="-3" cy="-3" rx="4" ry="3" fill="#ff8a8f" opacity=".7"/>
+        </g>
+        <!-- car key -->
+        <g transform="translate(206 196) rotate(-38)">
+          <!-- blade -->
+          <path d="M-11-18V-150L0-166L11-150V-130L5-124L11-118V-104L5-98L11-92V-70L4-64L11-58V-18Z" fill="url(#blade)"/>
+          <path d="M-3-150V-24" stroke="#8d8784" stroke-width="3" stroke-linecap="round"/>
+          <path d="M-11-150V-18" stroke="#ffffff" stroke-width="2" opacity=".8"/>
+          <!-- fob -->
+          <rect x="-46" y="-30" width="92" height="140" rx="40" fill="url(#fob)"/>
+          <rect x="-46" y="-30" width="92" height="140" rx="40" fill="none" stroke="#7a6e72" stroke-width="2"/>
+          <path d="M-36 10C-36-10-24-22-6-22" stroke="#ffffff" stroke-opacity=".35" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <rect x="-12" y="-38" width="24" height="16" rx="6" fill="#2b2326"/>
+          <!-- buttons -->
+          <g fill="#2e2629" stroke="#5c5155" stroke-width="2">
+            <circle cx="0" cy="6" r="16"/><circle cx="0" cy="44" r="16"/><circle cx="0" cy="80" r="12"/>
+          </g>
+          <g fill="none" stroke="#d9d2cf" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="-6" y="3" width="12" height="9" rx="2"/><path d="M-4 3V0a4 4 0 0 1 8 0v3"/>
+            <rect x="-6" y="41" width="12" height="9" rx="2"/><path d="M-4 41V38a4 4 0 0 1 8-1"/>
+            <path d="M-5 80h10M-5 80l3-3M-5 80l3 3"/>
+          </g>
+          <!-- key ring -->
+          <circle cx="0" cy="132" r="24" fill="none" stroke="url(#ring)" stroke-width="7"/>
+          <path d="M-18 118A24 24 0 0 1 10 110" stroke="#fff3c4" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <rect x="-8" y="104" width="16" height="12" rx="4" fill="#6b5f63"/>
+        </g>
+        <!-- graduation tag on the ring -->
+        <g transform="translate(290 300) rotate(12)">
+          <path d="M-22-28L0-40" stroke="url(#ring)" stroke-width="3"/>
+          <path d="M-30-30H34A8 8 0 0 1 42-22V22A8 8 0 0 1 34 30H-30L-48 0Z" fill="#fff7ef"/>
+          <path d="M-30 22H34" stroke="#e8d6c8" stroke-width="2"/>
+          <circle cx="-34" cy="0" r="5" fill="#d7c3b4"/>
+          <text x="-4" y="-4" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="650" font-size="17" fill="#8e1b24">Dott.</text>
+          <text x="-4" y="15" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="650" font-size="17" fill="#8e1b24">Enrico</text>
+        </g>
+        <!-- sparkles -->
+        <g fill="#ffe7a3">
+          <path d="M74 92l4 10 10 4-10 4-4 10-4-10-10-4 10-4Z"/>
+          <path d="M330 84l3 7 7 3-7 3-3 7-3-7-7-3 7-3Z" opacity=".8"/>
+          <path d="M346 212l2 5 5 2-5 2-2 5-2-5-5-2 5-2Z" opacity=".7"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<section class="band letter">
+  <div class="wrap">
+    <h2>Caro Enrico,</h2>
+    <div class="body">
+      <p>ce l'hai fatta. Dietro questa tesi ci sono ore passate tra centraline e sessioni di diagnosi, e lo strumento che ti ha accompagnato in tutto questo è stato Multiecuscan. Mi sembrava giusto che da oggi fosse anche tuo, per i progetti che verranno dopo la laurea.</p>
+      <p>Per non rovinarti la sorpresa non potevo chiederti l'Hardware Key del tuo PC, quindi FESSoft, che sviluppa Multiecuscan, mi ha dato un codice che puoi attivare tu, quando vuoi e sul computer che preferisci.</p>
+      <p>Complimenti, dottore. Te lo sei meritato tutto.</p>
+      <p class="sign">Alessio</p>
+    </div>
+  </div>
+</section>
+
+<section class="band gift">
+  <div class="wrap">
+    <h2>Una licenza Multiecuscan Registered</h2>
+    <p class="hint" style="max-width:46em">La versione completa del programma, con tutte le funzioni sbloccate, registrata a tuo nome.</p>
+    <div class="facts">
+      <div class="fact"><b>1 PC</b><span>scegli tu quale; puoi trasferirla in seguito, con qualche limite</span></div>
+      <div class="fact"><b>5.5+</b><span>valida per Multiecuscan 5.5 e versioni successive</span></div>
+      <div class="fact"><b>1 anno</b><span>di aggiornamenti gratuiti del software</span></div>
+      <div class="fact"><b>Nessuna</b><span>scadenza: puoi attivare il codice quando vuoi</span></div>
+    </div>
+    <p class="thanks">Un grazie a <strong>FESSoft Ltd.</strong> per aver reso possibile il regalo senza rovinare la sorpresa.</p>
+  </div>
+</section>
+
+<section class="band unlock" id="sblocca">
+  <div class="wrap">
+    <div>
+      <h2>Sblocca il tuo codice</h2>
+      <p class="hint">Il codice è cifrato in questa pagina. Inserisci la password che ti ho mandato a parte: la decifratura avviene solo nel tuo browser e niente viene inviato da nessuna parte.</p>
+    </div>
+    <div class="console">
+      <form id="form" autocomplete="off" novalidate>
+        <label for="pwd">Password</label>
+        <div class="row">
+          <input type="password" id="pwd" name="pwd" autocapitalize="off" spellcheck="false" required>
+          <button type="submit" id="go">Sblocca</button>
+        </div>
+        <label class="show" for="peek"><input type="checkbox" id="peek"> Mostra password</label>
+        <div class="err" id="err" role="alert" aria-live="polite"></div>
+      </form>
+      <ul class="log" id="log" hidden></ul>
+      <div class="got" id="got" hidden>
+        <h3>Ecco il tuo promo code</h3>
+        <p>Copialo e segui i passaggi qui sotto per attivarlo.</p>
+        <div class="code" id="code"></div>
+        <div class="row">
+          <button type="button" id="copy">Copia il codice</button>
+          <a class="btn ghost" id="open" href="https://www.multiecuscan.net/RegisterPromo.aspx" target="_blank" rel="noopener">Vai all'attivazione ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band howto">
+  <div class="wrap">
+    <h2>Come attivarlo</h2>
+    <ol class="steps">
+      <li><div><b>Installa Multiecuscan sul PC che userai</b><span>Scarica l'ultima versione (5.5 o successiva) da <a href="https://www.multiecuscan.net/" target="_blank" rel="noopener">multiecuscan.net</a> e avvialo.</span></div></li>
+      <li><div><b>Trova il tuo Hardware Key</b><span>Clicca il pulsante blu <em>REGISTER</em> in basso a sinistra: nella finestra di registrazione c'è l'Hardware Key del tuo computer.</span></div></li>
+      <li><div><b>Richiedi la licenza</b><span>Su <a href="https://www.multiecuscan.net/RegisterPromo.aspx" target="_blank" rel="noopener">multiecuscan.net/RegisterPromo.aspx</a> inserisci nome, email, paese, il promo code e l'Hardware Key, poi premi <em>Get License</em>. Controlla bene l'Hardware Key prima di inviare.</span></div></li>
+      <li><div><b>Aspetta l'email con la License Key</b><span>Di solito arriva in pochi minuti. Se non la vedi, controlla anche lo spam.</span></div></li>
+      <li><div><b>Attiva</b><span>Incolla la License Key nella finestra <em>REGISTER</em> e premi <em>Activate</em>. Multiecuscan si riavvia e in alto compare la scritta <em>REGISTERED</em>.</span></div></li>
+    </ol>
+    <p class="note"><b>Il promo code vale per una sola attivazione.</b> Usalo sul PC che userai davvero per la diagnosi. Se il sito ti chiede chi ti ha dato il codice, indica FESSoft Ltd. Per qualsiasi problema c'è <a href="mailto:support@multiecuscan.net">support@multiecuscan.net</a>.</p>
+  </div>
+</section>
+
+<footer class="band">
+  <p>Buona strada, dottore.</p>
+</footer>
+
+<script>
+{
+  // Dati cifrati (AES-256-GCM, chiave derivata dalla password con PBKDF2-SHA256).
+  const PAYLOAD = /*PAYLOAD*/{"salt": "A0wH+l5v+vAiCXJ3tPtctw==", "iv": "zHHDa+Q47g+ufebj", "iter": 600000, "ct": "YKbUewtNBvWXAMUydKVBiiBead0s2xJ9ALDpHNX4b1Q="}/*END*/;
+
+  const $ = id => document.getElementById(id);
+  const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+  const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const wait = ms => new Promise(r => setTimeout(r, calm ? 0 : ms));
+
+  async function decrypt(password) {
+    const enc = new TextEncoder();
+    const base = await crypto.subtle.importKey("raw", enc.encode(password), "PBKDF2", false, ["deriveKey"]);
+    const key = await crypto.subtle.deriveKey(
+      { name: "PBKDF2", salt: b64(PAYLOAD.salt), iterations: PAYLOAD.iter, hash: "SHA-256" },
+      base, { name: "AES-GCM", length: 256 }, false, ["decrypt"]
+    );
+    const plain = await crypto.subtle.decrypt({ name: "AES-GCM", iv: b64(PAYLOAD.iv) }, key, b64(PAYLOAD.ct));
+    return new TextDecoder().decode(plain);
+  }
+
+  const steps = [
+    ["Connessione all'interfaccia", "ok"],
+    ["Lettura centralina", "Dott. E. Cavuoto"],
+    ["Verifica laurea magistrale", "superata"],
+    ["Decifratura codice", "ok"]
+  ];
+
+  async function reveal(code) {
+    $("form").hidden = true;
+    const log = $("log");
+    log.innerHTML = steps.map(s => `<li>› ${s[0]}… <b>${s[1]}</b></li>`).join("");
+    log.hidden = false;
+    for (const li of log.children) { await wait(380); li.classList.add("on"); }
+    await wait(450);
+    log.hidden = true;
+    $("code").textContent = code;
+    $("got").hidden = false;
+    confetti();
+  }
+
+  $("peek").addEventListener("change", e => { $("pwd").type = e.target.checked ? "text" : "password"; });
+
+  $("form").addEventListener("submit", async e => {
+    e.preventDefault();
+    const err = $("err"), go = $("go"), pwd = $("pwd").value.trim().toLowerCase();
+    err.textContent = "";
+    if (!PAYLOAD) { err.textContent = "Il codice non è ancora stato inserito nella pagina."; return; }
+    if (!pwd) { err.textContent = "Scrivi la password che ti ho mandato."; return; }
+    go.disabled = true; go.textContent = "Verifica…";
+    try {
+      const code = await decrypt(pwd);
+      await reveal(code);
+    } catch {
+      err.textContent = "Password non corretta. Controlla i trattini e riprova.";
+    } finally {
+      go.disabled = false; go.textContent = "Sblocca";
+    }
+  });
+
+  $("copy").addEventListener("click", async () => {
+    const btn = $("copy");
+    try { await navigator.clipboard.writeText($("code").textContent); btn.textContent = "Copiato ✓"; }
+    catch { btn.textContent = "Selezionalo e copialo a mano"; }
+    setTimeout(() => { btn.textContent = "Copia il codice"; }, 2500);
+  });
+
+  function confetti() {
+    if (calm) return;
+    const c = document.createElement("canvas");
+    c.style.cssText = "position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9";
+    document.body.appendChild(c);
+    const dpr = devicePixelRatio || 1, W = innerWidth, H = innerHeight;
+    c.width = W * dpr; c.height = H * dpr;
+    const g = c.getContext("2d"); g.scale(dpr, dpr);
+    const cols = ["#c8232e", "#e9b949", "#ffffff", "#7fae58", "#8e1b24"];
+    const bits = Array.from({ length: 180 }, () => ({
+      x: W / 2 + (Math.random() - .5) * W * .3, y: H * .45,
+      vx: (Math.random() - .5) * 14, vy: -Math.random() * 16 - 6,
+      r: Math.random() * Math.PI, vr: (Math.random() - .5) * .3,
+      w: 6 + Math.random() * 6, h: 4 + Math.random() * 6, col: cols[Math.floor(Math.random() * cols.length)]
+    }));
+    let t = 0;
+    (function tick() {
+      g.clearRect(0, 0, W, H);
+      for (const b of bits) {
+        b.vy += .38; b.vx *= .99; b.x += b.vx; b.y += b.vy; b.r += b.vr;
+        g.save(); g.translate(b.x, b.y); g.rotate(b.r); g.fillStyle = b.col;
+        g.fillRect(-b.w / 2, -b.h / 2, b.w, b.h * Math.abs(Math.cos(b.r * 2))); g.restore();
+      }
+      if (++t < 220) requestAnimationFrame(tick); else c.remove();
+    })();
+  }
+}
+</script>
+</body>
+</html>
